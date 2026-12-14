@@ -1,8 +1,20 @@
 # petro-index · 千界花园 P 系（石油替代 / Power-to-X）
 
 > [!NOTE]
-> **📌 仓库状态** · 🟡 草案(proposed) · `Python` · 生成 2026-12-14 · **工程线**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃(active) · `Python` · 生成 2026-12-14 · **工程线**
+> 🏠 [yimeng2026](https://github.com/yimeng2026) ｜ 🗂 [garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [garden-registry](https://github.com/yimeng2026/garden-registry)
+
+## 一句话
+P 系全线索目录，从 petro-registry/repos.csv 自动生成。
 
 ## 内容
-- `gen_index.py`：从 petro-registry/data/repos.csv 自动生成 INDEX.md
+- `gen_index.py`：确定性生成 `INDEX.md`（仿 garden-index）
+- `INDEX.md`：按 tier 分组的 16 仓表
+
+## 复算
+```bash
+python gen_index.py
+```
+
+## 关联
+[garden-index](https://github.com/yimeng2026/garden-index)（母法） · [petro-registry](https://github.com/yimeng2026/petro-registry)
