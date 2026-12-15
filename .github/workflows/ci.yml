@@ -20,3 +20,23 @@ jobs:
           python-version: "3.12"
       - name: syntax check (compileall)
         run: python -m compileall -q gen_index.py
+
+  generated:
+    name: INDEX.md up to date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: petro-index
+      - uses: actions/checkout@v4
+        with:
+          repository: yimeng2026/petro-registry
+          path: petro-registry
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: regenerate INDEX.md from ../petro-registry, git diff must be empty
+        working-directory: petro-index
+        run: |
+          python gen_index.py
+          git diff --exit-code -- INDEX.md
