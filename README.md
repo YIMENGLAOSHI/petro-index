@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **📌 仓库状态** · 🟢 活跃(active) · `Python` · 生成 2026-12-14 · **工程线**
-> 🏠 [yimeng2026](https://github.com/yimeng2026) ｜ 🗂 [garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [garden-registry](https://github.com/yimeng2026/garden-registry)
+> 🏠 [YIMENGLAOSHI](https://github.com/YIMENGLAOSHI) ｜ 🗂 [garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 ## 一句话
 P 系全线索目录，从 petro-registry/repos.csv 自动生成。
@@ -17,4 +17,4 @@ python gen_index.py
 ```
 
 ## 关联
-[garden-index](https://github.com/yimeng2026/garden-index)（母法） · [petro-registry](https://github.com/yimeng2026/petro-registry)
+[garden-index](https://github.com/YIMENGLAOSHI/garden-index)（母法） · [petro-registry](https://github.com/YIMENGLAOSHI/petro-registry)
