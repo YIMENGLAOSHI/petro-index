@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: syntax check (compileall)
@@ -32,7 +32,7 @@ jobs:
         with:
           repository: yimeng2026/petro-registry
           path: petro-registry
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: regenerate INDEX.md from ../petro-registry, git diff must be empty
